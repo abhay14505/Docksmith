@@ -1,0 +1,5 @@
+#!/bin/bash
+# docksmith - convenience wrapper
+# Makes 'docksmith' available as a command when in the project root.
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$SCRIPT_DIR/docksmith.py" "$@"
