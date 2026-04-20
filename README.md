@@ -483,3 +483,10 @@ The assembled rootfs must contain the required binaries. Alpine provides a minim
 | `unshare` + `chroot` | Standard Linux primitives; no external runtimes needed |
 | Python (no dependencies) | Runs on any Linux system with Python 3.8+; zero `pip install` required |
 | Sorted tar entries + zeroed timestamps | Ensures byte-for-byte reproducible digests across machines and builds |
+
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
