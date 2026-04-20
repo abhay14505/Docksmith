@@ -487,6 +487,6 @@ The assembled rootfs must contain the required binaries. Alpine provides a minim
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
